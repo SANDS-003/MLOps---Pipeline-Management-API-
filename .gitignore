@@ -1,0 +1,10 @@
+target/
+*.class
+.idea/
+*.iml
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+.vscode/
+.DS_Store
